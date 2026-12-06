@@ -1,0 +1,15 @@
+date,paid_by,amount,description,category,participants,mode,shares
+2026-01-02,Yogesh,480.0,Train tickets Madurai-Goa,travel,Arun;Divya;Karan;Meera;Yogesh,equal,
+2026-01-02,Divya,60.5,Station snacks,food,Arun;Divya;Karan;Meera;Yogesh,equal,
+2026-01-03,Arun,340.0,Beach shack lunch,food,Arun;Divya;Karan;Meera;Yogesh,equal,
+2026-01-03,Meera,520.0,Two hotel rooms night 1,stay,Arun;Divya;Karan;Meera;Yogesh,equal,
+2026-01-03,Karan,95.0,Scooter fuel,travel,Arun;Karan;Yogesh,equal,
+2026-01-03,Yogesh,150.0,Water sports (Karan x2 rides),fun,Karan;Yogesh,shares,Karan:2;Yogesh:1
+2026-01-04,Divya,210.75,Seafood dinner,food,Arun;Divya;Karan;Meera;Yogesh,equal,
+2026-01-04,Arun,520.0,Two hotel rooms night 2,stay,Arun;Divya;Karan;Meera;Yogesh,equal,
+2026-01-04,Meera,45.2,Coffee and cake,food,Divya;Meera,exact,Divya:2210;Meera:2310
+2026-01-04,Karan,180.0,Club entry,fun,Arun;Divya;Karan;Meera;Yogesh,percent,Arun:20;Divya:20;Karan:20;Meera:20;Yogesh:20
+2026-01-05,Yogesh,88.4,Breakfast dosa run,food,Arun;Divya;Karan;Meera;Yogesh,equal,
+2026-01-05,Divya,260.0,Souvenir shopping split,shopping,Divya;Meera,equal,
+2026-01-05,Arun,480.0,Train tickets Goa-Madurai,travel,Arun;Divya;Karan;Meera;Yogesh,equal,
+2026-01-05,Meera,72.0,Taxi to station,travel,Arun;Divya;Karan;Meera;Yogesh,equal,
